@@ -61,4 +61,8 @@ The NxtTrendz application allows users to browse a catalog of products, add item
 git clone https://github.com/manoj2304s/nxtTrendz.git  
 cd nxtTrendz  
 npm install  
-# or if using pnpm: pnpm install  
+# or if using pnpm: pnpm install
+npm start  
+# or pnpm start  
+
+
